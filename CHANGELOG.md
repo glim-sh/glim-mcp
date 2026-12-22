@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased - 2026-12-22
+
+### <!-- 2 -->🐛 Bug Fixes
+- **twitter:** X calls failed from December 19 to 21; they work again, and x402 payments for the failed calls were refunded
+- **twitter:** `glim_twitter_search` succeeds far more often when limited to certain hours or filtered to media or quote posts. These searches always return newest posts first, and if nothing matches, any charge is refunded
+
+### <!-- 3 -->🚀 Performance
+- **twitter:** looking up an X article with `glim_twitter_get` returns its full text, usually in 10-16 seconds
+
+### Removed
+- **detect:** `glim_detect_ai` and REST `POST /api/v1/detect/ai` are retired. Calls to them are free and say so
+
 ## [1.3.0](https://github.com/glim-sh/glim-mcp/compare/v1.2.0...v1.3.0) - 2026-08-11
 
 ### <!-- 1 -->🎉 New Features
